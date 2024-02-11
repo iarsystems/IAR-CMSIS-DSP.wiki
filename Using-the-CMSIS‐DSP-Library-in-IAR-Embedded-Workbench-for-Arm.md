@@ -65,7 +65,7 @@ In the debugger, you can add the result variables to the __Watch__ window so tha
 
 ![image](https://user-images.githubusercontent.com/54443595/236420344-930c95d9-fa10-427c-950f-6cd593d2297f.png)
 
-### Benchmarking functions
+## Benchmarking functions
 Now we take advantage of the Arm Cortex-M CoreSight™ cycle counters for some performance insights. In IAR Embedded Workbench, these can be easily accessed via the __Registers__ window, under the "Current CPU Registers" group, such as `CYCLECOUNTER` and `CCSTEP`:
 
 ![image](https://user-images.githubusercontent.com/54443595/236420703-664d2eca-3be0-4f06-adad-7ada4bfd2067.png)
