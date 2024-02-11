@@ -1,9 +1,9 @@
 In this article you will learn how you can start using the CMSIS-DSP Library directly from the IAR Embedded Workbench for Arm without having to build it from the sources. Further below we will go through some interesting performance comparisons.
 
 ## Arm Cortex-M instruction groups
-The Cortex-M cores have specific silicon options for Digital Signal Processing (DSP) with different types of floating point units (FPU). The -M4 cores introduced DSP instructions. Some -M4/-M7/-M33 cores have an option for single-precision (SP) FPU and the -M7 has also an option for double-precision (DP) FPU. 
+The Cortex-M cores have specific silicon options for Digital Signal Processing (DSP) with different types of floating-point units (FPU). The -M4 cores introduced DSP instructions. Some -M4/-M7/-M33 cores have an option for single-precision (SP) FPU and the -M7 has also an option for double-precision (DP) FPU. 
 
-| Group    | # instructions | Cortex M0,M0+,M1,M3 | Cortex M4  | Cortex M7 | Cortex M23 | Cortex M33      |
+| Group    | # instructions | Cortex M0~M3        | Cortex M4  | Cortex M7 | Cortex M23 | Cortex M33      |
 | -------- | -------------: | ------------------- | ---------- | --------- | ---------  | --------------- |
 | DSP      |             80 | No                  | Yes        | Yes       | No         | Optional        |
 | SP float |             25 | No                  | Optional   | Optional  | No         | Optional        |
@@ -184,4 +184,4 @@ In practical terms, if a Cortex-M running at 100 MHz executes this code to trans
 ![image](https://user-images.githubusercontent.com/54443595/236434846-0acc3475-3673-4124-983f-4dcce8b0c71d.png)
 
 ## Summary
-IAR Embedded Workbench for Arm unleashes compute performance by providing highly optimized CMSIS-DSP libraries for Cortex-M devices with DSP instructions.
+For those looking for legacy versions of the library, IAR Embedded Workbench for Arm 9.40.1+ ships with ready-to-use, pre-built CMSIS-DSP Libraries for the supported target devices. Such CMSIS-DSP pre-built libraries were based on an earlier version 1.8.0 (using CMSIS 5.7.0), which does not include the library's bleeding-edge features. In both cases, IAR Embedded Workbench for Arm unleashes compute performance by providing highly optimized versions of the CMSIS-DSP libraries for Cortex-M devices for applications requiring higher compute performance.
