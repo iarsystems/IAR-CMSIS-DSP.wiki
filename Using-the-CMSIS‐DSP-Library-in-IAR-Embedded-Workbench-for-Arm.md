@@ -31,7 +31,8 @@ And that is it!
 
 Based on your selection, a pre-built CMSIS-DSP Library, built for high speed, will be automatically imported into the project. At the same time, the directory containing the necessary library header files (`<arm_math.h>`, ...) will be implicitly added to the search path used by the C/C++ Preprocessor.
 
->__Note__ Alternatively, for advanced tweaking of the CMSIS-DSP Library internal options, the original library project containing build configurations for the supported core variants, alongside its full source code, is provided under `arm\CMSIS\DSP\Projects\IAR\`, enabling end users to customize their libraries.
+>[!Note]
+>Alternatively, for advanced tweaking of the CMSIS-DSP Library internal options, the original library project containing build configurations for the supported core variants, alongside its full source code, is provided under `arm\CMSIS\DSP\Projects\IAR\`, enabling end users to customize their libraries.
 
 ## Test-driving the CMSIS-DSP Library
 Using the `main()` function below, we can compare performance when calculating √2 with the C Standard Math Library (`<math.h>`) functions and then with the CMSIS-DSP Library counterpart (`<arm_math.h>`):
@@ -86,7 +87,8 @@ We used this breakpoint-based benchmarking technique with that `main()` function
 | `sqrtf()`        |                                229  | 17                                      | 17                                     |
 | `arm_sqrt_f32()` |                                252  | 14                                      | 14                                     |
 
->__Warning__ Only for reference. Precise results will vary when changing the compiler/library/target combination.
+>[!WARNING]
+>Only for reference. Precise results will vary when changing the compiler/library/target combination.
 
 This simple test immediately gives important insights:
 - The first is that the compute performance when using `double` data types on target variants without a double-precision (DP) FPU will impose substantial overhead. In this case, it took roughly 50 times more to execute.
@@ -179,7 +181,8 @@ By running the demonstration on different targets, while using the cycle countin
 | `arm_max_f32()`              | 24348         | 7972       | 7972       |
 | __TOTAL__                    | 2165012       | 121491     | 122879     |
 
->__Warning__ Only for reference. Precise results will vary when changing the compiler/library/target combination.
+>[!WARNING]
+>Only for reference. Precise results will vary when changing the compiler/library/target combination.
 
 In practical terms, if a Cortex-M running at 100 MHz executes this code to transform the 1024-sample signal, it will take ~21.7ms if it is a Cortex-M3 and a mere ~1.2ms if it is a Cortex-M4/-M7, clearly showing that with the introduction of DSP instructions, this FFT algorithm can deliver results much faster, on a different order of magnitude.
 
