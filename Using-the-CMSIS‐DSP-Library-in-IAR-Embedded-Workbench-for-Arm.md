@@ -1,7 +1,7 @@
 In this article you will learn how you can start using the CMSIS-DSP Library directly from the IAR Embedded Workbench for Arm without having to build it from the sources. Further below we will go through some interesting performance comparisons.
 
 > [!WARNING]
-> The IAR Embedded Workbench for Arm V9.xx ships with pre-built CMSIS-DSP Libraries based on version 1.8.0, released alongside CMSIS 5.7.0. For new projects, is is recommended to use the latest stable version.
+> The IAR Embedded Workbench for Arm V9.xx ships with pre-built CMSIS-DSP Libraries based on version 1.8.0, released alongside CMSIS 5.7.0. For new projects, it is recommended to use the latest stable version.
 
 
 ## Arm Cortex-M instruction groups
